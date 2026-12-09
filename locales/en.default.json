@@ -342,7 +342,8 @@
   "shopify": {
     "checkout": {
       "contact": {
-        "optional_phone_label": "By checking the box you consent to everything. "
+        "optional_phone_label": "By checking the box you consent to everything. ",
+        "phone_rollup_accessibility_label": "By checking the box you consent to everything. 2"
       }
     }
   }
