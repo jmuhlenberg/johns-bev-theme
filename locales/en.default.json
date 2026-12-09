@@ -342,8 +342,7 @@
   "shopify": {
     "checkout": {
       "contact": {
-        "optional_phone_label": "By checking the box you consent to everything. ",
-        "phone_tooltip": "By entering your mobile number, you agree to receive automated transactional order and shipping text updates from ZitSticka at the phone number provided. Consent is not a condition of purchase. Message frequency varies. Msg & data rates may apply. Reply STOP to unsubscribe or HELP for help. View our Privacy policy and Terms of service."
+        "optional_phone_label": "By entering your mobile number, you agree to receive automated transactional order and shipping text updates from ZitSticka at the phone number provided. Consent is not a condition of purchase. Message frequency varies. Msg & data rates may apply. Reply STOP to unsubscribe or HELP for help. View our Privacy policy and Terms of service."
       }
     }
   }
